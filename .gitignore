@@ -1,0 +1,11 @@
+/config.yaml
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+*.log
+/old_ver/
+/test/
+__pycache__/
+*.py[cod]
+/.chrome_profile/

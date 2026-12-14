@@ -1,0 +1,12 @@
+cdp_port: 9993
+login_expected_user_text: ""
+login_poll_interval_sec: 8
+login_poll_timeout_sec: 600
+default_category: ""
+
+config_xlsx: "人群包配置.xlsx"
+profile_dir: ".chrome_profile"
+latest_log_file: "latest_run.log"
+
+# 填写云图页面地址中 aadvid 参数的数字，建议保留引号。
+yuntu_advertiser_id: ""
